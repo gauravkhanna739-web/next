@@ -1,0 +1,6 @@
+{
+  "name": "Next Gen Washing Machine Service Center",
+  "description": "Trusted doorstep repair in Chikkamagaluru for washing machines, refrigerators, air conditioners, and microwave ovens. Call 6362915596 for same-day service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
